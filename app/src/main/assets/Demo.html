@@ -8,6 +8,9 @@
     <script>
         setTimeout(()=>{
             console.log("Javascript: Hello World.");
+            console.info("Javascript info log.");
+            console.warn("Javascript warn log.");
+            console.error("Javascript error log.");
             const bridge = window.WebViewJavascriptBridge;
             // JS tries to call the native method to judge whether it has been loaded successfully and let itself know whether its user is in android app or IOS app
             bridge.callHandler('DeviceLoadJavascriptSuccess', {key: 'JSValue'}, function(response) {

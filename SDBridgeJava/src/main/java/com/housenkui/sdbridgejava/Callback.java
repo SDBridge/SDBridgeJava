@@ -1,7 +1,8 @@
 package com.housenkui.sdbridgejava;
 
-import java.util.AbstractMap;
+import java.util.HashMap;
 
+@FunctionalInterface
 public interface Callback {
-    void call(AbstractMap map);
+    void call(HashMap<String, Object> map);
 }

@@ -1,5 +1,8 @@
 package com.housenkui.sdbridgejava;
-import java.util.AbstractMap;
+
+import java.util.HashMap;
+
+@FunctionalInterface
 public interface Handler {
-    void handler(AbstractMap<String,Object> map, Callback callback);
+    void handler(HashMap<String, Object> map, Callback callback);
 }

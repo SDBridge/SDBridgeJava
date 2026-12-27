@@ -1,5 +1,6 @@
 package com.housenkui.sdbridgejava;
 
+@FunctionalInterface
 public interface ConsolePipe {
-    void post(String string);
+    void post(String level, String message);
 }
